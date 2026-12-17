@@ -1,5 +1,5 @@
 # 💫 About Me:
-Frontend Developer with 2 years of experience developing modern web applications. Developed the frontend for an Academic Portal for my school and worked on both frontend and backend features for a Fiverr-like marketplace project at Cybersoft Academy.
+Fullstack Developer with 2 years of experience developing modern web applications. Developed the frontend for an Academic Portal for my school and worked on both frontend and backend features for a Fiverr-like marketplace project at Cybersoft Academy.
 
 
 ## 🌐 Socials:
